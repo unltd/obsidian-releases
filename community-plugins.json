@@ -44378,13 +44378,13 @@
     "author": "Manuel Stagars",
     "description": "Shows complete filenames, including extensions, in the native File Explorer. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "stagars-m/full-file-extensions"
-    },
-    { 
-      "id": "minimalist-terminal",
-      "name": "Minimalist Terminal",
-      "author": "unltd",
-      "description": "Embedded terminal for Obsidian — run CLI tools, use AI agents right inside your vault",
-      "repo": "unltd/minimalist-terminal",
-      "branch": "main"
-    }
-  ]
+  },
+  { 
+    "id": "minimalist-terminal",
+    "name": "Minimalist Terminal",
+    "author": "unltd",
+    "description": "Embedded terminal for Obsidian — run CLI tools, use AI agents right inside your vault",
+    "repo": "unltd/minimalist-terminal",
+    "branch": "main"
+  }
+]
